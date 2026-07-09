@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui;
+  background: #f5f5f5;
+  padding: 40px;
+  transition: 0.4s;
+}
+
+body.dark {
+  background: #1f1f1f;
+  color: white;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+.card {
+  container-type: inline-size;
+
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+body.dark .card {
+  background: #333;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: color-mix(in srgb, royalblue 30%, white);
+}
+
+.card:has(button:hover) {
+  outline: 3px solid royalblue;
+}
+
+@container (max-width:400px) {
+  .card {
+    background: orange;
+  }
+}

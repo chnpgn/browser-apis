@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Modern Browser APIs Demo</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Modern Browser APIs</h1>
+      <p>Explore new browser capabilities without frameworks.</p>
+    </header>
+
+    <section class="card">
+      <h2>Popover API</h2>
+
+      <button popovertarget="info">Show Popover</button>
+
+      <div id="info" popover>This popover requires no JavaScript.</div>
+    </section>
+
+    <section class="card">
+      <h2>Native Dialog</h2>
+
+      <button id="openDialog">Open Dialog</button>
+
+      <dialog id="dialog">
+        <h3>Hello 👋</h3>
+
+        <p>This is the HTML Dialog element.</p>
+
+        <form method="dialog">
+          <button>Close</button>
+        </form>
+      </dialog>
+    </section>
+
+    <section class="card">
+      <h2>Clipboard API</h2>
+
+      <button id="copy">Copy Text</button>
+    </section>
+
+    <section class="card">
+      <h2>Fullscreen API</h2>
+
+      <button id="fullscreen">Fullscreen</button>
+    </section>
+
+    <section class="card">
+      <h2>Web Share API</h2>
+
+      <button id="share">Share</button>
+    </section>
+
+    <section class="card">
+      <h2>EyeDropper API</h2>
+
+      <button id="eyedropper">Pick Color</button>
+
+      <p id="color"></p>
+    </section>
+
+    <section class="card">
+      <h2>File API</h2>
+
+      <input type="file" id="file" />
+
+      <p id="filename"></p>
+    </section>
+
+    <section class="card">
+      <h2>View Transition API</h2>
+
+      <button id="theme">Toggle Theme</button>
+    </section>
+
+    <section class="card">
+      <h2>Browser Info</h2>
+
+      <pre id="browser"></pre>
+    </section>
+  </body>
+</html>
